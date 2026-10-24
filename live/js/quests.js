@@ -359,7 +359,10 @@ function openNpcDialog(npc, quest) {
     let skip = false;
 
     // 📍 Jeśli gracz kliknie w trakcie pisania – pokaż od razu cały tekst
-    const skipHandler = () => { skip = true; };
+    const skipHandler = () => { 
+      skip = true; 
+      Analytics.clickSkip();
+    };
     element.addEventListener("click", skipHandler);
 
     const parts = text.split(/(<br>)/g);
@@ -521,6 +524,7 @@ function openNpcDialog(npc, quest) {
         playSound("open-slot", 0.4);
         showingQuest = true;
         renderDialog(true);
+        //Analytics.clickMission();
       };
   
     } else if (quest?.originQuestId && isOriginQuestActive) {
@@ -577,10 +581,12 @@ function openNpcDialog(npc, quest) {
              
         if (showingQuest) {
           acceptNpcQuest(npc.questId, quest.title, quest.type, npc.name, quest.storyEvent, quest.objective);
+          Analytics.acceptMission();
         } else {
           playSound("open-slot", 0.4);
           showingQuest = true;
           renderDialog(true);
+          Analytics.clickMission();
         }
       };
     }    

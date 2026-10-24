@@ -1,5 +1,5 @@
 {
-  "version": "1792177825737",
+  "version": "1792866619796",
   "baseUrl": "https://Poul12.github.io/rpglooter-assets/",
   "files": [
     {
@@ -3093,6 +3093,12 @@
       "type": "asset"
     },
     {
+      "path": "img/vfx/eggs.png",
+      "hash": "3ee64a540fbe6a931f1c4a06a807d5d7",
+      "size": 358664,
+      "type": "asset"
+    },
+    {
       "path": "img/vfx/executioner.png",
       "hash": "a6199ddc46193774438f6a92dba959fd",
       "size": 62646,
@@ -3141,6 +3147,12 @@
       "type": "asset"
     },
     {
+      "path": "img/vfx/open-eggs.png",
+      "hash": "4dcf45541508e88065b99f65e801bac8",
+      "size": 511590,
+      "type": "asset"
+    },
+    {
       "path": "img/vfx/opening-strike.png",
       "hash": "e9f4928bcbc81cf26268c98a8660e5e8",
       "size": 59505,
@@ -3168,6 +3180,12 @@
       "path": "img/vfx/provocation.png",
       "hash": "f0e783852fe9715237515ae4221e572f",
       "size": 61788,
+      "type": "asset"
+    },
+    {
+      "path": "img/vfx/queen-hidden.png",
+      "hash": "b7c571068271dcdfccd593311c4c4b1e",
+      "size": 340468,
       "type": "asset"
     },
     {
@@ -3264,6 +3282,12 @@
       "path": "img/vfx/stun.png",
       "hash": "1b8ca7eb9a84afcc797dac5085ac7da8",
       "size": 25708,
+      "type": "asset"
+    },
+    {
+      "path": "img/vfx/venom.png",
+      "hash": "29c7e03f5a8de162074c974c34b27f24",
+      "size": 231253,
       "type": "asset"
     },
     {
@@ -3982,8 +4006,8 @@
     },
     {
       "path": "live/js/battle.js",
-      "hash": "b294498b7decf027215c35515c290cb7",
-      "size": 51416,
+      "hash": "e9d8082832abec70158bea6b6835bf59",
+      "size": 51572,
       "type": "code"
     },
     {
@@ -4144,8 +4168,8 @@
     },
     {
       "path": "live/js/quests.js",
-      "hash": "2c65dc69b661bc21829bf0b3d702d17b",
-      "size": 38051,
+      "hash": "e22f0a5e99c2150d08b1e73f7c7d1575",
+      "size": 38201,
       "type": "code"
     },
     {

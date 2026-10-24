@@ -523,7 +523,7 @@ function renderOptions() {
       /*img.style.display = "block";*/
       img.style.marginTop = "20px";
       //img.style.transform = "translateY(30px)";
-      
+      //console.log(`enemy name, sprite`, opt.enemyData.name, opt.enemyData.sprite);
       div.appendChild(slotBg);
 
       if(!opt.enemyData.isDead) {
@@ -1130,6 +1130,8 @@ if (enemySlot) {
       break;
     case "npc":
       enemySlot.classList.add("enemy-glow", "enemy-glow-npc");
+      Analytics.enterNpc();
+      //console.log(`npc click`, opt.npcData.id);
       break;
   }
   
