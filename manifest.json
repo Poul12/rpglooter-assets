@@ -1,5 +1,5 @@
 {
-  "version": "1796480996735",
+  "version": "1796510525316",
   "baseUrl": "https://Poul12.github.io/rpglooter-assets/",
   "files": [
     {
@@ -492,6 +492,12 @@
       "path": "img/buttons/use-shrine-icon.png",
       "hash": "953c1713b09c0cdf5f6620b68fc072ed",
       "size": 114003,
+      "type": "asset"
+    },
+    {
+      "path": "img/classes/warrior-avatar.png",
+      "hash": "b367c198894b1b9a6b716da4c459a037",
+      "size": 726231,
       "type": "asset"
     },
     {
