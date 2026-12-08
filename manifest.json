@@ -1,5 +1,5 @@
 {
-  "version": "1796510525316",
+  "version": "1796702583442",
   "baseUrl": "https://Poul12.github.io/rpglooter-assets/",
   "files": [
     {
@@ -3024,6 +3024,66 @@
       "path": "img/maps/world-map.png",
       "hash": "03d6c9ff3516cc8c2a02bcdb70c399fa",
       "size": 3146124,
+      "type": "asset"
+    },
+    {
+      "path": "img/ui/exploration/arrows/arrow-left.png",
+      "hash": "b1e59910512b5adfea284b515fd5ea0b",
+      "size": 132233,
+      "type": "asset"
+    },
+    {
+      "path": "img/ui/exploration/arrows/arrow-right.png",
+      "hash": "d6d13feb2117c923ec3df0631f90b105",
+      "size": 132748,
+      "type": "asset"
+    },
+    {
+      "path": "img/ui/exploration/location-title-frame.png",
+      "hash": "f38b16f88fca39b66e83fd1d9c4f5d88",
+      "size": 97443,
+      "type": "asset"
+    },
+    {
+      "path": "img/ui/exploration/markers/marker-boss.png",
+      "hash": "c3210dc9830e2c8449ccdf6db4422564",
+      "size": 81039,
+      "type": "asset"
+    },
+    {
+      "path": "img/ui/exploration/markers/marker-chest.png",
+      "hash": "889fed1ce6f619ddba5e2542085f348b",
+      "size": 66620,
+      "type": "asset"
+    },
+    {
+      "path": "img/ui/exploration/markers/marker-event.png",
+      "hash": "3d16fed8fe19b4476ea5c55f3ec1f263",
+      "size": 63513,
+      "type": "asset"
+    },
+    {
+      "path": "img/ui/exploration/markers/marker-fire.png",
+      "hash": "99200047bf4ab9a769fcc8439c35ad27",
+      "size": 60403,
+      "type": "asset"
+    },
+    {
+      "path": "img/ui/exploration/markers/marker-shrine.png",
+      "hash": "68f7709f6e54c7d5de0881af13b9168e",
+      "size": 64236,
+      "type": "asset"
+    },
+    {
+      "path": "img/ui/exploration/markers/marker-skull.png",
+      "hash": "4779d50fc900bea205ae394366596c22",
+      "size": 64121,
+      "type": "asset"
+    },
+    {
+      "path": "img/ui/exploration/progress-frame.png",
+      "hash": "c9f7adf3a28be00d3ae59fba99d52f9f",
+      "size": 361899,
       "type": "asset"
     },
     {
