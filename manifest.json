@@ -1,5 +1,5 @@
 {
-  "version": "1796702583442",
+  "version": "1797363766245",
   "baseUrl": "https://Poul12.github.io/rpglooter-assets/",
   "files": [
     {
@@ -3024,6 +3024,24 @@
       "path": "img/maps/world-map.png",
       "hash": "03d6c9ff3516cc8c2a02bcdb70c399fa",
       "size": 3146124,
+      "type": "asset"
+    },
+    {
+      "path": "img/skill-frame-gold.png",
+      "hash": "3b5a404790374b5ffc908b09c4cf7280",
+      "size": 2580595,
+      "type": "asset"
+    },
+    {
+      "path": "img/ui/exploration/arrows/Untitled11_20261211181714.png",
+      "hash": "bed18ee27b828f8676897f6cb0cc1cfd",
+      "size": 358398,
+      "type": "asset"
+    },
+    {
+      "path": "img/ui/exploration/arrows/Untitled11_20261211181717.png",
+      "hash": "10b7cf97b6dba9a1c9ec4f8d0076a8c2",
+      "size": 358677,
       "type": "asset"
     },
     {
