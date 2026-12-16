@@ -1,5 +1,5 @@
 {
-  "version": "1797363766245",
+  "version": "1797446094042",
   "baseUrl": "https://Poul12.github.io/rpglooter-assets/",
   "files": [
     {
@@ -1110,6 +1110,18 @@
       "path": "img/frames/other-frame.png",
       "hash": "c6d6f0d2421f954ef65bdadcdcef2d1b",
       "size": 157554,
+      "type": "asset"
+    },
+    {
+      "path": "img/frames/round-Icon-frame2.png",
+      "hash": "1a37768c715104057ae6233a45e8419d",
+      "size": 2456085,
+      "type": "asset"
+    },
+    {
+      "path": "img/frames/round-icon-frame.png",
+      "hash": "bd1063e6f6722e5c91d3b9fe46b2a3f3",
+      "size": 2207386,
       "type": "asset"
     },
     {
