@@ -1,5 +1,5 @@
 {
-  "version": "1797446094042",
+  "version": "1797882450549",
   "baseUrl": "https://Poul12.github.io/rpglooter-assets/",
   "files": [
     {
@@ -1311,6 +1311,12 @@
       "type": "asset"
     },
     {
+      "path": "img/icons/chest.png",
+      "hash": "fa7f6d6824cec7f39419776c3e87a137",
+      "size": 284998,
+      "type": "asset"
+    },
+    {
       "path": "img/icons/closed-lock-icon.png",
       "hash": "b34fb25a2f4fb93abd1dca2871e18846",
       "size": 73298,
@@ -1668,6 +1674,12 @@
       "path": "img/icons/filter-shoulder-icon.png",
       "hash": "b875a8e4f422b4b5cfdaf128eba54b29",
       "size": 323246,
+      "type": "asset"
+    },
+    {
+      "path": "img/icons/flee.png",
+      "hash": "d64bfa9efd5255e410e2ca9b97f128b1",
+      "size": 317068,
       "type": "asset"
     },
     {
@@ -2157,6 +2169,12 @@
       "type": "asset"
     },
     {
+      "path": "img/icons/shrine.png",
+      "hash": "0f3b15b19ef9e4e0e605e72f846962e0",
+      "size": 289428,
+      "type": "asset"
+    },
+    {
       "path": "img/icons/skill-cooldown-icon.png",
       "hash": "218922edaa49f8bbf97148bd58f51ed9",
       "size": 50995,
@@ -2220,6 +2238,12 @@
       "path": "img/icons/stamina-regen-skill-icon.png",
       "hash": "4af20ed51719498bde441fd991cd5679",
       "size": 194329,
+      "type": "asset"
+    },
+    {
+      "path": "img/icons/start-combat.png",
+      "hash": "4a5a9bf0e2cfb5102e3980dbd23a3620",
+      "size": 340517,
       "type": "asset"
     },
     {
