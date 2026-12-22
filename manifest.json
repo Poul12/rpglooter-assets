@@ -1,5 +1,5 @@
 {
-  "version": "1797882450549",
+  "version": "1797930113284",
   "baseUrl": "https://Poul12.github.io/rpglooter-assets/",
   "files": [
     {
@@ -1678,8 +1678,8 @@
     },
     {
       "path": "img/icons/flee.png",
-      "hash": "d64bfa9efd5255e410e2ca9b97f128b1",
-      "size": 317068,
+      "hash": "0f3b15b19ef9e4e0e605e72f846962e0",
+      "size": 289428,
       "type": "asset"
     },
     {
@@ -2170,8 +2170,8 @@
     },
     {
       "path": "img/icons/shrine.png",
-      "hash": "0f3b15b19ef9e4e0e605e72f846962e0",
-      "size": 289428,
+      "hash": "d64bfa9efd5255e410e2ca9b97f128b1",
+      "size": 317068,
       "type": "asset"
     },
     {
