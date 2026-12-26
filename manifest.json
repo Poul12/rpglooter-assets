@@ -1,5 +1,5 @@
 {
-  "version": "1797930113284",
+  "version": "1798274692169",
   "baseUrl": "https://Poul12.github.io/rpglooter-assets/",
   "files": [
     {
@@ -388,6 +388,12 @@
     },
     {
       "path": "img/backgrounds/rivenfell-forest-scene.png",
+      "hash": "88ee21b197d8b5902b4ca6637c6c04ae",
+      "size": 3123701,
+      "type": "asset"
+    },
+    {
+      "path": "img/backgrounds/rivenfell-forest-scene2.png",
       "hash": "073e5e7301b72f4dc0a2c9c7e12a586c",
       "size": 3562067,
       "type": "asset"
